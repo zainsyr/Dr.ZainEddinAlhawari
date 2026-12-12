@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zainsyr.github.io/Dr.ZainEddinAlhawari/sitemap.xml
